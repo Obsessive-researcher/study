@@ -1,7 +1,7 @@
 #include<stdio.h>
-int main()
+#include "test.h"
+void test_function()
 {
     printf("Hello, World!\n");
-    printf("environmental testing\n");
-    return 0;
+    printf("environmental testing c\n");
 }
